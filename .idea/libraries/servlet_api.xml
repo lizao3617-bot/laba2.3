@@ -1,0 +1,10 @@
+<component name="libraryTable">
+  <library name="servlet-api">
+    <CLASSES>
+      <root url="file://$PROJECT_DIR$/../../../../../tomcat10/apache-tomcat-10.1.52/lib" />
+    </CLASSES>
+    <JAVADOC />
+    <SOURCES />
+    <jarDirectory url="file://$PROJECT_DIR$/../../../../../tomcat10/apache-tomcat-10.1.52/lib" recursive="false" />
+  </library>
+</component>
